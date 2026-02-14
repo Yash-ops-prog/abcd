@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+tensorflow
+protobuf
+joblib
+h5py
